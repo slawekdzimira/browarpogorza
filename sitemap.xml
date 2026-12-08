@@ -44,7 +44,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://browarpogorza.pl/piwo-z-wlasna-etykieta-dla-restauracji.html</loc><lastmod>2026-12-03</lastmod>
+    <loc>https://browarpogorza.pl/piwo-z-wlasna-etykieta-dla-restauracji.html</loc><lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://browarpogorza.pl/piwo-rzemieslnicze-dla-gastronomii.html</loc><lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -103,7 +108,7 @@
   </url>
   <url>
     <loc>https://browarpogorza.pl/en/private-label-beer.html</loc>
-    <lastmod>2026-10-25</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -355,7 +360,7 @@
   </url>
   <url>
     <loc>https://browarpogorza.pl/de/bier-mit-firmenlogo.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
